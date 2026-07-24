@@ -105,7 +105,7 @@ function About() {
       </section>
       <section className="founders" aria-label="Sócias">
         <Reveal className="founder">
-          <div className="founder-photo"><img src="/images/socias/natalia-retocada.png" alt="Natália Medeiros Affonso sorrindo" loading="lazy" /></div>
+          <div className="founder-photo"><img src="/images/socias/natalia-nova.jpeg" alt="Natália Medeiros Affonso sorrindo" loading="lazy" /></div>
           <div className="founder-meta"><h3>Natália Medeiros Affonso</h3></div>
           <p>Jornalista e estrategista digital. Atua com marketing desde 2018 e soma mais de seis anos de experiência em marketing digital e audiovisual.</p>
         </Reveal>
